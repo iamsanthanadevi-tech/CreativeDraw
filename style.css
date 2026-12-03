@@ -1,0 +1,150 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #e0c3fc, #8ec5fc);
+    min-height: 100vh;
+    color: #252545;
+}
+
+header {
+    text-align: center;
+    padding: 25px;
+    background: #302b63;
+    color: white;
+}
+
+header h1 {
+    font-size: 32px;
+    margin-bottom: 8px;
+}
+
+header p {
+    font-size: 15px;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 35px auto;
+    padding: 20px;
+    display: flex;
+    gap: 25px;
+    align-items: flex-start;
+}
+
+.toolbar {
+    width: 260px;
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.12);
+}
+
+.toolbar h2,
+.drawing-area h2 {
+    margin-bottom: 20px;
+    color: #302b63;
+}
+
+.toolbar label {
+    display: block;
+    margin: 18px 0 8px;
+    font-weight: bold;
+}
+
+.toolbar select,
+.toolbar input {
+    width: 100%;
+    cursor: pointer;
+}
+
+.toolbar select {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 7px;
+    font-size: 15px;
+}
+
+input[type="color"] {
+    height: 45px;
+    border: none;
+}
+
+input[type="range"] {
+    accent-color: #6c4ab6;
+}
+
+.buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 25px;
+}
+
+button {
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    background: #5546a5;
+    color: white;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #302b63;
+    transform: translateY(-2px);
+}
+
+.drawing-area {
+    flex: 1;
+    min-width: 0;
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.12);
+}
+
+canvas {
+    display: block;
+    width: 100%;
+    height: auto;
+    background: white;
+    border: 2px solid #5546a5;
+    border-radius: 8px;
+    cursor: crosshair;
+    touch-action: none;
+}
+
+.hint {
+    text-align: center;
+    margin-top: 15px;
+    color: #777;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #302b63;
+    color: white;
+}
+
+@media (max-width: 800px) {
+    .container {
+        flex-direction: column;
+    }
+
+    .toolbar {
+        width: 100%;
+    }
+
+    .drawing-area {
+        width: 100%;
+    }
+}

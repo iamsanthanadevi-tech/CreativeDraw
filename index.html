@@ -1,0 +1,63 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CreativeDraw - Drawing Application</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>🎨 CreativeDraw</h1>
+        <p>Unleash Your Creativity!</p>
+    </header>
+
+    <main class="container">
+
+        <section class="toolbar">
+
+            <h2>Drawing Tools</h2>
+
+            <label for="shape">Select Shape</label>
+            <select id="shape">
+                <option value="freehand">Freehand</option>
+                <option value="line">Line</option>
+                <option value="circle">Circle</option>
+                <option value="rectangle">Rectangle</option>
+                <option value="eraser">Eraser</option>
+            </select>
+
+            <label for="color">Drawing Color</label>
+            <input type="color" id="color" value="#000000">
+
+            <label for="width">Line Width: <span id="widthValue">5</span> px</label>
+            <input type="range" id="width" min="1" max="30" value="5">
+
+            <div class="buttons">
+                <button id="undo">↶ Undo</button>
+                <button id="redo">↷ Redo</button>
+                <button id="clear">🗑 Clear Canvas</button>
+                <button id="download">⬇ Download PNG</button>
+            </div>
+
+        </section>
+
+        <section class="drawing-area">
+            <h2>Drawing Canvas</h2>
+            <canvas id="canvas" width="800" height="500">
+                Your browser does not support HTML Canvas.
+            </canvas>
+            <p class="hint">Select a tool and start drawing!</p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>CreativeDraw | Designed using HTML, CSS and JavaScript</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
